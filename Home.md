@@ -42,6 +42,6 @@ dit vind ik een toffe toevoeging in haar design het springt er uit en maakt genr
 ## Christopher
 
 Christopher gebruikt hele duidelijke HTML waar ik wat van kan leren. 
-Hij maakt heel duidelijk sections en articles en maakt goed gebruik van nesting in zijn HTMl. 
- oook benoemt hij al zijn divs zodat er geen onduidelijkheden ontstaan.
+Hij maakt heel duidelijk sections en articles en maakt goed gebruik van nesting in zijn HTML. 
+Ook benoemt hij al zijn divs zodat er geen onduidelijkheden ontstaan.
 Source: https://github.com/christoph3r3w/MiddenWest-client-website/blob/ec68bc3e4ad6437856575c971a4a28057e2ca27a/index.html#L16-L68
