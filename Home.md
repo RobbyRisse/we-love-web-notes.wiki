@@ -17,6 +17,9 @@ De meeste apparaten waarvoor je ontwerpt, hebben waarschijnlijk een snelle verve
 
 ## Anna-Kyra
 Anna-Kyra kan snel ontwerpen maken, ze is super getalenteerd. Ze kan kleuren kiezen en een algemene uitstraling voor haar werk die doelgericht en boeiend is. Hierdoor zien de meeste websites die ze heeft gemaakt of waaraan ze heeft gewerkt er altijd gebruiksklaar uit. Vooral de laatste waaraan ze werkte in het team voor de bedrijfsidentiteit, lijkt op een handig intern hulpmiddel voor een bedrijf.
+<img width="960" alt="Screenshot 2024-02-14 111634" src="https://github.com/RobbyRisse/we-love-web-notes/assets/73262434/461f7202-6303-47ab-9e15-d6064e348dc0">
+zoals hier te zien is gebruikt ze veel kleuren en duidelijke fonts, hier leer ik erg veel van. 
+
 source : https://github.com/Anna-Kyra/look-and-feel-corporate-identity
 
 ## Misah
